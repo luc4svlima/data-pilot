@@ -110,11 +110,11 @@ streamlit run app.py
 
 ### Dashboard
 
-![Dashboard](docs/painel.png)
+![Dashboard](painel.png)
 
 ### Assistente de IA
 
-![Chat](docs/chat.png)
+![Chat](chat.png)
 
 ## Limitações
 
